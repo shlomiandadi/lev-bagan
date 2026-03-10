@@ -144,7 +144,7 @@ export default function App() {
       {/* ================= HERO SECTION ================= */}
       <section className="relative h-[95vh] min-h-[750px] flex items-center justify-center text-center px-4">
         <div 
-          className="absolute inset-0 bg-cover bg-center bg-fixed z-0"
+          className="absolute inset-0 bg-cover bg-center md:bg-fixed z-0"
           style={{ backgroundImage: "url('https://res.cloudinary.com/dzobulriy/image/upload/v1773137954/4fae3a045_545f8fb8-e532-4c77-adf9-5fe254b44eee_1_oagko3.jpg')" }}
         />
         <div className="absolute inset-0 bg-black/40 z-0" />
@@ -231,7 +231,7 @@ export default function App() {
       {/* ================= PRODUCTS GRID ================= */}
       <section className="relative py-40 px-6 overflow-hidden">
         <div 
-          className="absolute inset-0 bg-cover bg-center bg-fixed z-0"
+          className="absolute inset-0 bg-cover bg-center md:bg-fixed z-0"
           style={{ backgroundImage: "url('https://res.cloudinary.com/dzobulriy/image/upload/v1773137954/1b1dd7a88_d8f13252-6524-4cf5-aa57-279d187f1387_jus6q1.jpg')" }}
         />
         <div className="absolute inset-0 bg-[#064e3b]/70 backdrop-blur-sm z-0" />
@@ -259,7 +259,7 @@ export default function App() {
       {/* ================= SPECIAL GOOGLE OFFER BANNER ================= */}
       <section className="relative py-28 px-6 flex flex-col items-center overflow-hidden bg-[#f4f7f5]">
         <div 
-          className="absolute inset-0 bg-cover bg-center bg-fixed z-0 opacity-20"
+          className="absolute inset-0 bg-cover bg-center md:bg-fixed z-0 opacity-20"
           style={{ backgroundImage: "url('https://images.unsplash.com/photo-1416879598555-523e1e626e29?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')" }}
         />
         <div className="relative z-10 w-full max-w-5xl">
